@@ -1,0 +1,5 @@
+FIFO baseline on-time rate: 0.981 (255/260)
+Priority+EDD on-time rate: 0.996 (259/260)
+Relative improvement: 1.6%
+FIFO unscheduled (capacity exhausted before due horizon): 1
+Priority+EDD unscheduled: 1
